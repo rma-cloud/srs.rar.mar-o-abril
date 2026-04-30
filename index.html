@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dados para o RAR – MARÇO E ABRIL – 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #f8fafc;
+        }
+        h1, h2, h3, .font-poppins {
+            font-family: 'Poppins', sans-serif;
+        }
+        .tab-active {
+            border-bottom: 3px solid #fbbf24;
+            color: #fbbf24;
+        }
+        .content-section {
+            display: none;
+        }
+        .content-section.active {
+            display: block;
+            animation: fadeIn 0.4s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .stat-card {
+            transition: transform 0.2s;
+        }
+        .stat-card:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Cabeçalho -->
+    <header class="bg-[#003366] text-white sticky top-0 z-50 shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <span class="font-poppins font-bold text-lg tracking-tight uppercase">SERASA - RAR 2026</span>
+                </div>
+                <nav class="hidden md:flex space-x-6 h-full items-center text-xs font-semibold uppercase tracking-wider">
+                    <button onclick="showSection('geral')" class="nav-btn tab-active px-2 py-7 transition-all" id="btn-geral">Informações Gerais</button>
+                    <button onclick="showSection('marco')" class="nav-btn px-2 py-7 transition-all" id="btn-marco">Mês de Março</button>
+                    <button onclick="showSection('abril')" class="nav-btn px-2 py-7 transition-all" id="btn-abril">Mês de Abril</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        
+        <!-- SECÇÃO: INFORMAÇÕES GERAIS -->
+        <section id="geral" class="content-section active">
+            <div class="bg-[#004080] text-white py-16">
+                <div class="max-w-7xl mx-auto px-4 text-center md:text-left">
+                    <h2 class="text-4xl font-bold mb-2">Informações Gerais da Operação</h2>
+                    <p class="text-blue-100 flex items-center justify-center md:justify-start gap-2">
+                        <i class="fa-solid fa-users"></i> Estrutura, Metas e Dados Globais
+                    </p>
+                </div>
+            </div>
+            
+            <div class="max-w-7xl mx-auto px-4 py-12 space-y-8">
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Base Ativa -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-blue-600 stat-card flex items-center gap-6">
+                        <div class="w-16 h-16 rounded-full bg-blue-50 flex items-center justify-center">
+                            <i class="fa-solid fa-database text-blue-600 text-2xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-gray-400 text-xs font-bold uppercase mb-1">Base Ativa Total</p>
+                            <p class="text-3xl font-bold text-gray-800">7.816</p>
+                            <p class="text-gray-500 text-sm mt-1">Houve migração: não</p>
+                            <p class="text-gray-500 text-sm">Quantidade por região: Atuamos apenas no Nordeste</p>
+                        </div>
+                    </div>
+
+                    <!-- Sustentação e Pendências -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-blue-600 stat-card">
+                        <h3 class="font-bold text-lg mb-4 text-gray-800">Outras Informações</h3>
+                        <ul class="text-sm space-y-2 text-gray-600">
+                            <li><strong>SUSTENTAÇÃO ORAL:</strong> Realizada por advogado interno: 1 (RQ)</li>
+                            <li><strong>NÚMERO DE DEFESAS FEITAS PELA ENTER (ou plataforma semelhante):</strong> Não temos</li>
+                            <li><strong>PENDÊNCIAS DE PAUTA POR ADVOGADO:</strong> Sem pendências</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Metas -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm md:col-span-2 border-t-4 border-amber-500">
+                        <h3 class="text-lg font-bold mb-4 text-blue-900">RESULTADO DAS METAS CLIENTE</h3>
+                        <p class="text-gray-700 text-sm leading-relaxed">
+                            A Serasa não possui meta de encerramento e nem de acordo. Na prática, não realizamos acordos. A recomendação ocorre apenas em situações excepcionais, quando há comprovação interna de falha da Serasa ou em casos pós-sentença, com o objetivo exclusivo de gerar economia. Ainda assim, a Serasa não trata esses casos como acordo, mantendo o registro como decisão desfavorável. <br><br>
+                            Além disso, o principal objetivo da Serasa é alcançar o maior número possível de improcedências, meta que vem sendo gradativamente atingida e reversões com causa de pedir “Falta de Comunicação”.
+                        </p>
+                    </div>
+
+                    <!-- Equipe Dinâmica -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-amber-500">
+                        <h3 class="text-lg font-bold mb-4 text-blue-900">Dinâmica da Equipe</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <h4 class="font-bold text-sm text-gray-800 uppercase">Recessos e período</h4>
+                                <p class="text-sm text-gray-600">Advogado Brennon tirou recesso de 02/03 a 06/03</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-gray-800 uppercase">TURNOVER</h4>
+                                <ul class="text-sm text-gray-600 list-disc list-inside">
+                                    <li>Júlio (estagiário) : decisão pessoal</li>
+                                    <li>Juliany (advogada): decisão pessoal</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-gray-800 uppercase">TREINAMENTO / NOVATOS</h4>
+                                <p class="text-sm text-gray-600">Yasmin (advogada): participou de treinamento no mês de março para integração à base. Após a capacitação, iniciou a atuação com volume reduzido de processos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Organograma -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-indigo-600">
+                        <h3 class="text-lg font-bold mb-4 text-blue-900">ORGANOGRAMA DA EQUIPE</h3>
+                        <ul class="text-sm text-gray-700 space-y-2">
+                            <li><strong>COORDENAÇÃO DO TIME:</strong> CYLSSE BORBA (CEB)</li>
+                            <li><strong>LIDERANÇA:</strong> CAMILLA SIQUEIRA (CSSI)</li>
+                            <li><strong>ESTRATÉGICO:</strong> WALERIANNY (WCL)/MARIA ALICE (MAPA)</li>
+                            <li class="mt-4 font-bold text-gray-800">OPERAÇÃO:</li>
+                            <li class="pl-4">
+                                <strong>REGIÃO DA BAHIA:</strong><br>
+                                - Advogados:<br>
+                                - Brennon Silva (BSD)<br>
+                                - Victoria (VEB)<br>
+                                - Valmir (VJM)<br>
+                                - Remo (RQ)<br>
+                                - Juliany (JVC)
+                            </li>
+                            <li class="pl-4 mt-2">
+                                <strong>DEMAIS ESTADOS:</strong><br>
+                                Advogados:<br>
+                                - Erisson (ELF) – CE, RN<br>
+                                - Yasmin (YSM) – PI, PE, SE<br>
+                                - Amilton (AJM) – AL, AM, PB
+                            </li>
+                            <li class="pl-4 mt-2">
+                                <strong>Estagiários:</strong><br>
+                                Maria Eduarda<br>
+                                Alícia<br>
+                                Sthefanni<br>
+                                Deyvid<br>
+                                Júlio
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Relatórios -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-indigo-600">
+                        <h3 class="text-lg font-bold mb-4 text-blue-900">Nº DE RELATÓRIOS DO CLIENTE</h3>
+                        <p class="text-sm text-gray-800 font-bold mb-4">Quantidade total de relatórios: 09</p>
+                        
+                        <div class="space-y-4 text-sm text-gray-700">
+                            <div>
+                                <strong class="uppercase text-gray-800">Mensal:</strong>
+                                <ul class="list-none pl-2 mt-1 space-y-1">
+                                    <li>01 - Relatório mensal de entradas</li>
+                                    <li>02 - Relatório mensal de decisões</li>
+                                    <li>03 - Relatório mensal de encerrados</li>
+                                    <li>04 - Envio mensal da Planilha MÃE: É a base toda da Bahia de ativos e encerrados com as informações atualizadas de cada processo</li>
+                                    <li>05 - Relatório de falhas internas constatadas pela Serasa (Kurier)</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <strong class="uppercase text-gray-800">Quinzenal:</strong>
+                                <ul class="list-none pl-2 mt-1">
+                                    <li>Relatório de consultas/extratos juntadas em processos judiciais</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <strong class="uppercase text-gray-800">Semanal:</strong>
+                                <ul class="list-none pl-2 mt-1 space-y-1">
+                                    <li>01 - Planilha de decisões</li>
+                                    <li>02 - Mapeamento de despachos (FC)</li>
+                                    <li>03 - Mapeamento de despachos agressores</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECÇÃO: MARÇO -->
+        <section id="marco" class="content-section">
+            <div class="bg-slate-800 text-white py-16">
+                <div class="max-w-7xl mx-auto px-4">
+                    <h2 class="text-4xl font-bold mb-2">Dados do RAR - Mês de Março</h2>
+                    <p class="text-slate-400 italic">Consolidado e Produtividade</p>
+                </div>
+            </div>
+            
+            <div class="max-w-7xl mx-auto px-4 py-12 space-y-8">
+                
+                <!-- KPIs Março -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-b-4 border-blue-600 stat-card text-center">
+                        <p class="text-gray-400 text-xs font-bold uppercase mb-1">Decisões Março</p>
+                        <p class="text-3xl font-bold text-gray-800">549</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-b-4 border-green-500 stat-card text-center">
+                        <p class="text-gray-400 text-xs font-bold uppercase mb-1">Processos Encerrados</p>
+                        <p class="text-3xl font-bold text-green-600">276</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-b-4 border-indigo-400 stat-card text-center">
+                        <p class="text-gray-400 text-xs font-bold uppercase mb-1">Audiências Realizadas</p>
+                        <p class="text-3xl font-bold text-indigo-500">574</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-b-4 border-orange-400 stat-card text-center">
+                        <p class="text-gray-400 text-xs font-bold uppercase mb-1">Entradas dos Clientes</p>
+                        <p class="text-3xl font-bold text-orange-600">488</p>
+                    </div>
+                </div>
+
+                <!-- Despachos & Produtividade -->
+                <div class="grid md:grid-cols-1 gap-8">
+                    <div class="bg-white p-8 rounded-2xl shadow-sm">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="text-lg font-bold text-blue-900 border-l-4 border-yellow-400 pl-4">Produtividade da equipe geral</h3>
+                            <div class="bg-slate-100 px-4 py-2 rounded text-sm text-gray-700 font-bold">
+                                DESPACHOS MARÇO: <span class="text-blue-600">5</span> <span class="text-xs font-normal text-gray-500">(*apenas registros do Seven)</span>
+                            </div>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left text-sm whitespace-nowrap">
+                                <thead>
+                                    <tr class="bg-slate-50 border-b border-gray-200">
+                                        <th class="py-3 px-4 font-bold text-gray-700 uppercase">ADV</th>
+                                        <th class="py-3 px-4 font-bold text-gray-700 uppercase">COMPROMISSO</th>
+                                        <th class="py-3 px-4 font-bold text-gray-700 uppercase">PRAZO</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-gray-100">
+                                    <tr><td class="py-3 px-4 text-gray-600">Amilton Moreira da Silva Júnior</td><td class="py-3 px-4 font-semibold">193</td><td class="py-3 px-4 font-semibold">99</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">Brennon da Silva Dias</td><td class="py-3 px-4 font-semibold">247</td><td class="py-3 px-4 font-semibold">185</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">Erisson Luan de,França e Silva</td><td class="py-3 px-4 font-semibold">145</td><td class="py-3 px-4 font-semibold">140</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">Juliany Victoria M. de Castro</td><td class="py-3 px-4 font-semibold">159</td><td class="py-3 px-4 font-semibold">205</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">Remo R. da Costa Q. Filho</td><td class="py-3 px-4 font-semibold">175</td><td class="py-3 px-4 font-semibold">144</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">Remo R. da Costa Q. Filho,Valmir Andrade da Silva Junior</td><td class="py-3 px-4 font-semibold">222</td><td class="py-3 px-4 font-semibold">226</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">Victoria Ellen Monteiro Barbosa</td><td class="py-3 px-4 font-semibold">169</td><td class="py-3 px-4 font-semibold">243</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">WALERIANNY CAMPOS DE LIMA (estratégico)</td><td class="py-3 px-4 font-semibold">104</td><td class="py-3 px-4 font-semibold">68</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">Yasmin Melo Santana de Moura (assistente)</td><td class="py-3 px-4 font-semibold">78</td><td class="py-3 px-4 font-semibold">386</td></tr>
+                                </tbody>
+                                <tfoot>
+                                    <tr class="bg-blue-50 font-bold border-t-2 border-blue-200">
+                                        <td class="py-3 px-4 text-blue-900">TOTAL</td>
+                                        <td class="py-3 px-4 text-blue-900">1500</td>
+                                        <td class="py-3 px-4 text-blue-900">1698</td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- Decisões -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-blue-400">
+                        <h3 class="font-bold text-gray-800 mb-4 uppercase">Decisões</h3>
+                        <p class="text-2xl font-bold mb-4 text-blue-600">Total geral: 549</p>
+                        <ul class="text-sm space-y-2 text-gray-600">
+                            <li>- <strong>Favorável:</strong> 526
+                                <ul class="pl-4 mt-1 space-y-1">
+                                    <li>1º grau: 396</li>
+                                    <li>2º grau: 130</li>
+                                </ul>
+                            </li>
+                            <li class="pt-2">- <strong>Parcial sem ônus:</strong> 5</li>
+                            <li>- <strong>Desfavorável:</strong> 18</li>
+                        </ul>
+                    </div>
+
+                    <!-- Encerrados -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-green-400">
+                        <h3 class="font-bold text-gray-800 mb-4 uppercase">Processos Encerrados</h3>
+                        <p class="text-2xl font-bold mb-4 text-green-600">Total geral: 276</p>
+                        <ul class="text-sm space-y-2 text-gray-600">
+                            <li>- <strong>Favorável:</strong> 256</li>
+                            <li>- <strong>Parcial sem ônus:</strong> 12</li>
+                            <li>- <strong>Desfavorável:</strong> 7</li>
+                            <li>- <strong>Acordo:</strong> 1</li>
+                        </ul>
+                    </div>
+
+                    <!-- Audiências -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-indigo-400">
+                        <h3 class="font-bold text-gray-800 mb-4 uppercase">Audiências Realizadas</h3>
+                        <p class="text-2xl font-bold mb-4 text-indigo-600">Quantidade total: 574</p>
+                        <ul class="text-sm space-y-2 text-gray-600">
+                            <li><strong>Por advogado:</strong> 165</li>
+                            <li><strong>Por correspondente:</strong> 409</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Entradas por Estado -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-orange-400">
+                        <h3 class="text-lg font-bold mb-4 text-gray-800">Entradas por Estados (Total: 488)</h3>
+                        <table class="w-full text-left text-sm">
+                            <thead>
+                                <tr class="border-b">
+                                    <th class="py-2 px-2 text-gray-500 uppercase">ESTADO</th>
+                                    <th class="py-2 px-2 text-gray-500 uppercase text-right">QUANTIDADE</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-100">
+                                <tr><td class="py-2 px-2">AL</td><td class="py-2 px-2 text-right font-semibold">4</td></tr>
+                                <tr><td class="py-2 px-2">BA</td><td class="py-2 px-2 text-right font-semibold">223</td></tr>
+                                <tr><td class="py-2 px-2">CE</td><td class="py-2 px-2 text-right font-semibold">27</td></tr>
+                                <tr><td class="py-2 px-2">MA</td><td class="py-2 px-2 text-right font-semibold">32</td></tr>
+                                <tr><td class="py-2 px-2">PB</td><td class="py-2 px-2 text-right font-semibold">16</td></tr>
+                                <tr><td class="py-2 px-2">PE</td><td class="py-2 px-2 text-right font-semibold">12</td></tr>
+                                <tr><td class="py-2 px-2">PI</td><td class="py-2 px-2 text-right font-semibold">17</td></tr>
+                                <tr><td class="py-2 px-2">RN</td><td class="py-2 px-2 text-right font-semibold">13</td></tr>
+                                <tr><td class="py-2 px-2">SE</td><td class="py-2 px-2 text-right font-semibold">7</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Entradas por Objeto -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-orange-400">
+                        <h3 class="text-lg font-bold mb-4 text-gray-800">Quantidade por Objetos</h3>
+                        <ul class="text-sm space-y-3 text-gray-600">
+                            <li class="flex justify-between border-b pb-1"><span>ATRASO NA BAIXA</span> <span class="font-bold">2</span></li>
+                            <li class="flex justify-between border-b pb-1"><span>DESCUMPRIMENTO DE ORDEM JUDICIAL</span> <span class="font-bold">1</span></li>
+                            <li class="flex justify-between border-b pb-1"><span>EXECUÇÃO SUSPENSA</span> <span class="font-bold">1</span></li>
+                            <li class="flex justify-between border-b pb-1"><span>HOMÔNIMO</span> <span class="font-bold">1</span></li>
+                            <li class="flex justify-between border-b pb-1"><span>INCLUSÃO INDEVIDA</span> <span class="font-bold">37</span></li>
+                            <li class="flex justify-between border-b pb-1"><span>PARCERIA SPC</span> <span class="font-bold">26</span></li>
+                            <li class="flex justify-between border-b pb-1"><span>PRESCRIÇÃO</span> <span class="font-bold">5</span></li>
+                            <li class="flex justify-between border-b pb-1"><span>LIMPA NOME</span> <span class="font-bold">97</span></li>
+                            <li class="flex justify-between border-b pb-1"><span>FALTA DE COMUNICAÇÃO</span> <span class="font-bold text-orange-600">317</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECÇÃO: ABRIL -->
+        <section id="abril" class="content-section">
+            <div class="bg-[#1e293b] text-white py-16">
+                <div class="max-w-7xl mx-auto px-4">
+                    <h2 class="text-4xl font-bold mb-2">Dados do RAR - Mês de Abril</h2>
+                    <p class="text-slate-400 tracking-wide uppercase text-sm">Consolidado e Produtividade</p>
+                </div>
+            </div>
+            
+            <div class="max-w-7xl mx-auto px-4 py-12 space-y-8">
+
+                <!-- Produtividade -->
+                <div class="grid md:grid-cols-1 gap-8">
+                    <div class="bg-white p-8 rounded-2xl shadow-sm">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="text-lg font-bold text-blue-900 border-l-4 border-yellow-400 pl-4">Produtividade da equipe geral</h3>
+                            <div class="bg-slate-100 px-4 py-2 rounded text-sm text-gray-700 font-bold">
+                                DESPACHOS ABRIL: <span class="text-blue-600">12</span> <span class="text-xs font-normal text-gray-500">(*apenas registros do Seven)</span>
+                            </div>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left text-sm whitespace-nowrap">
+                                <thead>
+                                    <tr class="bg-slate-50 border-b border-gray-200">
+                                        <th class="py-3 px-4 font-bold text-gray-700 uppercase">ADV</th>
+                                        <th class="py-3 px-4 font-bold text-gray-700 uppercase">COMPROMISSO</th>
+                                        <th class="py-3 px-4 font-bold text-gray-700 uppercase">PRAZO</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-gray-100">
+                                    <tr><td class="py-3 px-4 text-gray-600">Amilton Moreira da Silva Júnior</td><td class="py-3 px-4 font-semibold">190</td><td class="py-3 px-4 font-semibold">130</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">Brennon da Silva Dias</td><td class="py-3 px-4 font-semibold">267</td><td class="py-3 px-4 font-semibold">246</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">Erisson Luan de,França e Silva</td><td class="py-3 px-4 font-semibold">156</td><td class="py-3 px-4 font-semibold">110</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">Juliany Victoria M. de Castro</td><td class="py-3 px-4 font-semibold">186</td><td class="py-3 px-4 font-semibold">190</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">Remo R. da Costa Q. Filho</td><td class="py-3 px-4 font-semibold">126</td><td class="py-3 px-4 font-semibold">115</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">Remo R. da Costa Q. Filho,Valmir Andrade da Silva Junior</td><td class="py-3 px-4 font-semibold">173</td><td class="py-3 px-4 font-semibold">173</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">Victoria Ellen Monteiro Barbosa</td><td class="py-3 px-4 font-semibold">182</td><td class="py-3 px-4 font-semibold">215</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">WALERIANNY CAMPOS DE LIMA (estratégico)</td><td class="py-3 px-4 font-semibold">27</td><td class="py-3 px-4 font-semibold">17</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">Maria Alice P. Amorim (estratégico + despachos)</td><td class="py-3 px-4 font-semibold">26</td><td class="py-3 px-4 font-semibold">19</td></tr>
+                                    <tr><td class="py-3 px-4 text-gray-600">Yasmin Melo Santana de Moura</td><td class="py-3 px-4 font-semibold">235</td><td class="py-3 px-4 font-semibold">92</td></tr>
+                                </tbody>
+                                <tfoot>
+                                    <tr class="bg-blue-50 font-bold border-t-2 border-blue-200">
+                                        <td class="py-3 px-4 text-blue-900">TOTAL</td>
+                                        <td class="py-3 px-4 text-blue-900">1568</td>
+                                        <td class="py-3 px-4 text-blue-900">1306</td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Painéis sem informação -->
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    
+                    <div class="bg-slate-50 p-6 rounded-2xl shadow-sm border border-slate-200 opacity-80">
+                        <h3 class="font-bold text-gray-500 mb-2 uppercase text-sm">Decisões</h3>
+                        <p class="text-gray-800 font-semibold mb-2">AINDA SEM AS INFORMAÇÕES</p>
+                    </div>
+
+                    <div class="bg-slate-50 p-6 rounded-2xl shadow-sm border border-slate-200 opacity-80">
+                        <h3 class="font-bold text-gray-500 mb-2 uppercase text-sm">Nº de Processos Encerrados</h3>
+                        <p class="text-gray-800 font-semibold mb-4">AINDA SEM AS INFORMAÇÕES</p>
+                        <ul class="text-xs space-y-1 text-gray-500">
+                            <li>Total geral:</li>
+                            <li>- Favorável:</li>
+                            <li>- Desfavorável:</li>
+                            <li>- Acordo pré sentença:</li>
+                            <li>- Acordo pós sentença:</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-50 p-6 rounded-2xl shadow-sm border border-slate-200 opacity-80">
+                        <h3 class="font-bold text-gray-500 mb-2 uppercase text-sm">Audiências Realizadas</h3>
+                        <p class="text-gray-800 font-semibold mb-4">AINDA SEM AS INFORMAÇÕES</p>
+                        <ul class="text-xs space-y-1 text-gray-500">
+                            <li>Quantidade total:</li>
+                            <li>Por advogado:</li>
+                            <li>Por correspondente:</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-50 p-6 rounded-2xl shadow-sm border border-slate-200 opacity-80">
+                        <h3 class="font-bold text-gray-500 mb-2 uppercase text-sm">Entradas dos Clientes</h3>
+                        <p class="text-gray-800 font-semibold mb-2">AINDA SEM AS INFORMAÇÕES</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-gray-100 py-8">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-gray-400 text-xs">
+            <p>&copy; 2026 - Relatório RAR Serasa</p>
+            <p class="mt-2 md:mt-0 font-bold">CONFIDENCIAL</p>
+        </div>
+    </footer>
+
+    <script>
+        function showSection(sectionId) {
+            // Esconde todas as seções
+            document.querySelectorAll('.content-section').forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Mostra a seção desejada
+            const target = document.getElementById(sectionId);
+            if (target) {
+                target.classList.add('active');
+            }
+
+            // Atualiza os estilos das abas de navegação
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('tab-active');
+            });
+            const activeBtn = document.getElementById('btn-' + sectionId);
+            if (activeBtn) {
+                activeBtn.classList.add('tab-active');
+            }
+
+            // Rola suavemente para o topo ao trocar de aba
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
